@@ -1,0 +1,11 @@
+{"plugins": [],
+ "package": "lean-sat-core",
+ "options": {},
+ "name": "SatCore.Proofs",
+ "isModule": false,
+ "importArts":
+ {"SatCore.Spec":
+  ["/Users/asarkisyan/Documents/lean-sat-core/.lake/build/lib/lean/SatCore/Spec.olean"],
+  "SatCore.Defs":
+  ["/Users/asarkisyan/Documents/lean-sat-core/.lake/build/lib/lean/SatCore/Defs.olean"]},
+ "dynlibs": []}

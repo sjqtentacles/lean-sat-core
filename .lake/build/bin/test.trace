@@ -1,0 +1,23 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs": "c44ad85ddea49aae",
+ "log":
+ [{"message":
+   ".> MACOSX_DEPLOYMENT_TARGET=99.0 /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/bin/clang -o /Users/asarkisyan/Documents/lean-sat-core/.lake/build/bin/test @/Users/asarkisyan/Documents/lean-sat-core/.lake/build/bin/test.rsp",
+   "level": "trace"}],
+ "inputs":
+ [["linkObjs",
+   [["/Users/asarkisyan/Documents/lean-sat-core/.lake/build/ir/TestMain.c.o.export",
+     "847957ffb3f7c12f"],
+    ["/Users/asarkisyan/Documents/lean-sat-core/.lake/build/ir/SatCore/Defs.c.o.export",
+     "02f0bd89c0c706e7"],
+    ["/Users/asarkisyan/Documents/lean-sat-core/.lake/build/ir/SatCore/Spec.c.o.export",
+     "c15c9fd01be65f25"],
+    ["/Users/asarkisyan/Documents/lean-sat-core/.lake/build/ir/SatCore/Proofs.c.o.export",
+     "1952d6ceca301f3d"]]],
+  ["linkLibs", "00000000000006bb"],
+  ["Lean 4.31.0, commit 68218e876d2a38b1985b8590fff244a83c321783",
+   "fc45ac412f28501c"],
+  ["traceArgs: #[]", "00000000000006bb"],
+  ["arm64-apple-darwin24.6.0", "77c16133d139df5a"]],
+ "depHash": "15e791ebb2b945d0"}

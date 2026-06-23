@@ -1,0 +1,32 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["95d92c8face1d12b.olean"],
+  "m": false,
+  "i": "4fa10945ebd7bb9c.ilean",
+  "c": "3cb94edd2afadf4a.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/asarkisyan/Documents/lean-sat-core/.lake/build/lib/lean /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/bin/lean /Users/asarkisyan/Documents/lean-sat-core/SatCore/Defs.lean -o /Users/asarkisyan/Documents/lean-sat-core/.lake/build/lib/lean/SatCore/Defs.olean -i /Users/asarkisyan/Documents/lean-sat-core/.lake/build/lib/lean/SatCore/Defs.ilean -c /Users/asarkisyan/Documents/lean-sat-core/.lake/build/ir/SatCore/Defs.c --setup /Users/asarkisyan/Documents/lean-sat-core/.lake/build/ir/SatCore/Defs.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["SatCore.Defs:deps",
+   [["deps",
+     [["«lean-sat-core»/SatCore:extraDep",
+       [["@«lean-sat-core»:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.31.0, commit 68218e876d2a38b1985b8590fff244a83c321783",
+   "fc45ac412f28501c"],
+  ["/Users/asarkisyan/Documents/lean-sat-core/SatCore/Defs.lean",
+   "db326106e7394930"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: SatCore.Defs", "665a5172d03d6461"],
+  ["Package.id?: (some lean-sat-core)", "d1a68ef90d5f2001"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "69f7ad27d223b360"}

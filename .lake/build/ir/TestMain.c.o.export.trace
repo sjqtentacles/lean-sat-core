@@ -1,0 +1,18 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs": "847957ffb3f7c12f.o",
+ "log":
+ [{"message":
+   ".> /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/bin/clang -c -o /Users/asarkisyan/Documents/lean-sat-core/.lake/build/ir/TestMain.c.o.export /Users/asarkisyan/Documents/lean-sat-core/.lake/build/ir/TestMain.c -I /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/include -fstack-clash-protection -fdata-sections -ffunction-sections -fvisibility=hidden -Wno-unused-command-line-argument --sysroot /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0 -nostdinc -isystem /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/include/clang -O3 -DNDEBUG -DLEAN_EXPORTING",
+   "level": "trace"}],
+ "inputs":
+ [["TestMain:c",
+   [["/Users/asarkisyan/Documents/lean-sat-core/.lake/build/ir/TestMain.c",
+     "d1a18b50c30c8c9f"],
+    ["Lean 4.31.0, commit 68218e876d2a38b1985b8590fff244a83c321783",
+     "fc45ac412f28501c"]]],
+  ["Lean 4.31.0, commit 68218e876d2a38b1985b8590fff244a83c321783",
+   "fc45ac412f28501c"],
+  ["traceArgs: #[-O3, -DNDEBUG, -DLEAN_EXPORTING]", "c1efb66122fb2b9a"],
+  ["arm64-apple-darwin24.6.0", "77c16133d139df5a"]],
+ "depHash": "9ef39a448abd4aa3"}
